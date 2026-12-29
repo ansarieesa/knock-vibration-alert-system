@@ -1,0 +1,15 @@
+Component,Quantity,Unit Price (Tk),Total Price (Tk)
+Microphone,1,40,40
+Potentiometer,1,25,25
+BC547 Transistor,2,10,20
+BC548 Transistor,1,10,10
+7476 JK Flip-Flop IC,1,60,60
+TSOP1738 IR Receiver,1,80,80
+555 Timer IC,1,20,20
+IR LED Transmitter,1,15,15
+Push Button,1,10,10
+Resistors,10,5,50
+Capacitors,5,10,50
+Buzzer,1,50,50
+"Miscellaneous (wires, PCB, etc.)",-,65,65
+TOTAL,,,495
